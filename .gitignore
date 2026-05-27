@@ -1,0 +1,38 @@
+## Carpetas de compilación
+bin/
+obj/
+
+## Archivos de configuración sensibles
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+## Secretos de usuario
+*.pfx
+*.key
+secrets.json
+
+## Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+## Logs
+*.log
+logs/
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+## Claude Code (instrucciones locales del IDE)
+CLAUDE.md
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
